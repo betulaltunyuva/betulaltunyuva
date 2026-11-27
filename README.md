@@ -36,10 +36,8 @@
 #### 🧠 Machine Learning & Computer Vision
 
 <p align="center">
-  <a href="https://github.com/betulaltunyuva/yolov8-person-counting"><img src="assets/cards/yolov8-person-counting.svg" width="49%" alt="YOLOv8 Person Counting — person detection in videos" /></a>
+  <a href="https://github.com/betulaltunyuva/yolov8-person-counting"><img src="assets/cards/yolov8-person-counting.svg" width="49%" alt="Smart Human Counting — person counting with a YOLO26n model fine-tuned on a custom dataset" /></a>
   <a href="https://github.com/betulaltunyuva/som-customer-segmentation"><img src="assets/cards/som-customer-segmentation.svg" width="49%" alt="SOM Customer Segmentation — unsupervised clustering" /></a>
-  <a href="https://github.com/betulaltunyuva/breast-cancer-decision-tree-classification"><img src="assets/cards/breast-cancer-decision-tree-classification.svg" width="49%" alt="Breast Cancer Classification — explainable decision trees" /></a>
-  <a href="https://github.com/betulaltunyuva/wine-classification-project"><img src="assets/cards/wine-classification-project.svg" width="49%" alt="Wine Classification — model comparison with a Streamlit app" /></a>
 </p>
 
 #### 💻 Web & Algorithms
@@ -60,7 +58,8 @@
   <img src="https://img.shields.io/badge/Streamlit-131c38?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Gemini-131c38?style=flat-square&logo=googlegemini&logoColor=a78bfa" alt="Gemini" />
   <img src="https://img.shields.io/badge/FAISS-131c38?style=flat-square" alt="FAISS" />
-  <img src="https://img.shields.io/badge/YOLOv8-131c38?style=flat-square" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/YOLO26-131c38?style=flat-square" alt="YOLO26" />
+  <img src="https://img.shields.io/badge/Roboflow-131c38?style=flat-square&logo=roboflow&logoColor=a78bfa" alt="Roboflow" />
   <img src="https://img.shields.io/badge/OpenFlow%20%2F%20SDN-131c38?style=flat-square" alt="OpenFlow / SDN" />
   <img src="https://img.shields.io/badge/Open%20vSwitch-131c38?style=flat-square" alt="Open vSwitch" />
   <img src="https://img.shields.io/badge/GNS3-131c38?style=flat-square" alt="GNS3" />
