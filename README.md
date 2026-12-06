@@ -36,15 +36,15 @@
 #### 🧠 Machine Learning & Computer Vision
 
 <p align="center">
+  <a href="https://github.com/betulaltunyuva/sepsis-ai"><img src="assets/cards/sepsis-ai.svg" width="49%" alt="SepsisAI — early sepsis prediction in the ICU with SHAP explanations" /></a>
   <a href="https://github.com/betulaltunyuva/yolov8-person-counting"><img src="assets/cards/yolov8-person-counting.svg" width="49%" alt="Smart Human Counting — person counting with a YOLO26n model fine-tuned on a custom dataset" /></a>
   <a href="https://github.com/betulaltunyuva/som-customer-segmentation"><img src="assets/cards/som-customer-segmentation.svg" width="49%" alt="SOM Customer Segmentation — unsupervised clustering" /></a>
 </p>
 
-#### 💻 Web & Algorithms
+#### 💻 Web Development
 
 <p align="center">
   <a href="https://github.com/betulaltunyuva/react-typescript-web-lab"><img src="assets/cards/react-typescript-web-lab.svg" width="49%" alt="Developer Portfolio — React and TypeScript" /></a>
-  <a href="https://github.com/betulaltunyuva/collatz-random-number-generator"><img src="assets/cards/collatz-random-number-generator.svg" width="49%" alt="Collatz PRNG — pseudo-random number generator" /></a>
 </p>
 
 <img src="assets/sections/stack.svg" width="100%" alt="Tech stack" />
