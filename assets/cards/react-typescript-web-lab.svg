@@ -9,7 +9,7 @@
 <rect x="26" y="28" width="44" height="44" rx="12" fill="#a3e635" fill-opacity="0.15" stroke="#a3e635" stroke-opacity="0.5"/>
 <text x="48" y="58" text-anchor="middle" font-size="22">💻</text>
 <text x="86" y="50" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Developer Portfolio</text>
-<text x="86" y="70" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#a3e635">betulaltunyuva/react-typescript-web-lab</text>
+<text x="86" y="70" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#a3e635">betulaltunyuva/betulaltunyuva.github.io</text>
 <text x="28" y="104" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">My personal portfolio: responsive and accessible,</text>
 <text x="28" y="125" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">with dark mode, project filtering and CI/CD</text>
 <text x="28" y="146" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">deployment to GitHub Pages.</text>

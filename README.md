@@ -1,7 +1,7 @@
 <img src="assets/header.svg" width="100%" alt="Betül Altunyuva — Software Engineering · AI / LLM · Networks & Security · Mobile" />
 
 <p align="center">
-  <a href="https://betulaltunyuva.github.io/react-typescript-web-lab/"><img src="https://img.shields.io/badge/portfolio-131c38?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" /></a>
+  <a href="https://betulaltunyuva.github.io/"><img src="https://img.shields.io/badge/portfolio-131c38?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/bet%C3%BCl-altunyuva-1a2230295"><img src="https://img.shields.io/badge/linkedin-131c38?style=for-the-badge&logo=linkedin&logoColor=818cf8" alt="LinkedIn" /></a>
   <a href="mailto:betulaltunyuva@gmail.com"><img src="https://img.shields.io/badge/email-131c38?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
 </p>
@@ -45,7 +45,7 @@
 #### 💻 Web Development
 
 <p align="center">
-  <a href="https://github.com/betulaltunyuva/react-typescript-web-lab"><img src="assets/cards/react-typescript-web-lab.svg" width="49%" alt="Developer Portfolio — React and TypeScript" /></a>
+  <a href="https://github.com/betulaltunyuva/betulaltunyuva.github.io"><img src="assets/cards/react-typescript-web-lab.svg" width="49%" alt="Developer Portfolio — React and TypeScript" /></a>
 </p>
 
 <img src="assets/sections/stack.svg" width="100%" alt="Tech stack" />
