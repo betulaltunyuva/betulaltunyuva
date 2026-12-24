@@ -10,11 +10,11 @@
 <text x="48" y="58" text-anchor="middle" font-size="22">👥</text>
 <text x="86" y="50" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Smart Human Counting</text>
 <text x="86" y="70" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#f472b6">betulaltunyuva/yolov8-person-counting</text>
-<text x="28" y="104" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Counts people in crowded videos with a YOLO26n</text>
-<text x="28" y="125" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">model fine-tuned on my own hand-labeled dataset</text>
-<text x="28" y="146" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">(6,306 boxes, test mAP50 0.885) and ByteTrack.</text>
+<text x="28" y="104" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Counts people and line crossings in videos with a</text>
+<text x="28" y="125" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">YOLOv8s model trained on a custom dataset</text>
+<text x="28" y="146" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">(20,010 boxes, test mAP50 0.941) and ByteTrack.</text>
 <rect x="28" y="164" width="65" height="24" rx="12" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>
-<text x="60.5" y="180" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#e2e8f0">YOLO26</text>
+<text x="60.5" y="180" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#e2e8f0">YOLOv8</text>
 <rect x="101" y="164" width="77" height="24" rx="12" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>
 <text x="139.5" y="180" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#e2e8f0">Roboflow</text>
 <rect x="186" y="164" width="84" height="24" rx="12" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>

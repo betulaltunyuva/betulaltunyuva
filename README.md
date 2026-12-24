@@ -15,6 +15,7 @@
 #### 🤖 AI & LLM Applications
 
 <p align="center">
+  <a href="https://github.com/betulaltunyuva/faultproof-ai"><img src="assets/cards/faultproof-ai.svg" width="49%" alt="FaultProof AI — seven AI agents that diagnose, repair and verify microservice failures" /></a>
   <a href="https://github.com/betulaltunyuva/ai-research-assistant"><img src="assets/cards/ai-research-assistant.svg" width="49%" alt="AI Research Assistant — multi-agent research platform with web search, RAG and memory" /></a>
   <a href="https://github.com/betulaltunyuva/learnlens-ai"><img src="assets/cards/learnlens-ai.svg" width="49%" alt="LearnLens AI — multimodal adaptive AI tutor" /></a>
 </p>
@@ -37,7 +38,7 @@
 
 <p align="center">
   <a href="https://github.com/betulaltunyuva/sepsis-ai"><img src="assets/cards/sepsis-ai.svg" width="49%" alt="SepsisAI — early sepsis prediction in the ICU with SHAP explanations" /></a>
-  <a href="https://github.com/betulaltunyuva/yolov8-person-counting"><img src="assets/cards/yolov8-person-counting.svg" width="49%" alt="Smart Human Counting — person counting with a YOLO26n model fine-tuned on a custom dataset" /></a>
+  <a href="https://github.com/betulaltunyuva/yolov8-person-counting"><img src="assets/cards/yolov8-person-counting.svg" width="49%" alt="Smart Human Counting — person counting with a YOLOv8s model trained on a custom dataset" /></a>
   <a href="https://github.com/betulaltunyuva/som-customer-segmentation"><img src="assets/cards/som-customer-segmentation.svg" width="49%" alt="SOM Customer Segmentation — unsupervised clustering" /></a>
 </p>
 
@@ -58,7 +59,7 @@
   <img src="https://img.shields.io/badge/Streamlit-131c38?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Gemini-131c38?style=flat-square&logo=googlegemini&logoColor=a78bfa" alt="Gemini" />
   <img src="https://img.shields.io/badge/FAISS-131c38?style=flat-square" alt="FAISS" />
-  <img src="https://img.shields.io/badge/YOLO26-131c38?style=flat-square" alt="YOLO26" />
+  <img src="https://img.shields.io/badge/YOLOv8-131c38?style=flat-square" alt="YOLOv8" />
   <img src="https://img.shields.io/badge/Roboflow-131c38?style=flat-square&logo=roboflow&logoColor=a78bfa" alt="Roboflow" />
   <img src="https://img.shields.io/badge/OpenFlow%20%2F%20SDN-131c38?style=flat-square" alt="OpenFlow / SDN" />
   <img src="https://img.shields.io/badge/Open%20vSwitch-131c38?style=flat-square" alt="Open vSwitch" />
