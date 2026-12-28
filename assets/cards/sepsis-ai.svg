@@ -10,9 +10,9 @@
 <text x="48" y="58" text-anchor="middle" font-size="22">🩺</text>
 <text x="86" y="50" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">SepsisAI</text>
 <text x="86" y="70" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12.5" fill="#f472b6">betulaltunyuva/sepsis-ai</text>
-<text x="28" y="104" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Predicts sepsis in the ICU hours before diagnosis</text>
-<text x="28" y="125" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">on 40,336 PhysioNet patients, with SHAP-explained</text>
-<text x="28" y="146" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">alarms, hospital adaptation and a live dashboard.</text>
+<text x="28" y="104" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">Shows that half of a good sepsis score can come</text>
+<text x="28" y="125" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">from how long the record is: a shortcut found</text>
+<text x="28" y="146" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#cbd5e1">with SHAP in 40,336 ICU patients. Live demo.</text>
 <rect x="28" y="164" width="77" height="24" rx="12" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>
 <text x="66.5" y="180" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#e2e8f0">LightGBM</text>
 <rect x="113" y="164" width="70" height="24" rx="12" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.55"/>
