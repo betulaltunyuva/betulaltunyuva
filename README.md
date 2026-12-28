@@ -60,6 +60,8 @@
   <img src="https://img.shields.io/badge/Streamlit-131c38?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Gemini-131c38?style=flat-square&logo=googlegemini&logoColor=a78bfa" alt="Gemini" />
   <img src="https://img.shields.io/badge/FAISS-131c38?style=flat-square" alt="FAISS" />
+  <img src="https://img.shields.io/badge/Pandas-131c38?style=flat-square&logo=pandas&logoColor=a78bfa" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-131c38?style=flat-square&logo=numpy&logoColor=22d3ee" alt="NumPy" />
   <img src="https://img.shields.io/badge/PyTorch-131c38?style=flat-square&logo=pytorch&logoColor=FF4B4B" alt="PyTorch" />
   <img src="https://img.shields.io/badge/LightGBM-131c38?style=flat-square" alt="LightGBM" />
   <img src="https://img.shields.io/badge/YOLOv8-131c38?style=flat-square" alt="YOLOv8" />
